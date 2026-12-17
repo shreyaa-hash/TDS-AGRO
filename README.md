@@ -1,5 +1,7 @@
 # TDS Agro — Solar Solutions Website
 
+<p align="center"><a href="https://tds-agro.vercel.app/"><strong>🌐 Live Demo</strong></a> &nbsp;•&nbsp; <a href="https://github.com/shreyaa-hash/TDS-AGRO"><strong>💻 Source Code</strong></a></p>
+
 A responsive solar-energy website built to present residential and commercial solar solutions, savings information, project highlights, and consultation options. The landing page includes interactive sections, a consultation flow, and a solar-themed visual experience.
 
 ## Highlights
